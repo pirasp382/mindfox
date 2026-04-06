@@ -1,0 +1,10 @@
+{
+    "statuscode":200,
+    "expectedValue":{
+	"surname": "Admin",
+	"firstname": "Max",
+	"username": "admin",
+	"avatarUrl": null,
+	"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwiZ3JvdXBzIjpbInVzZXIiXSwidXNlcm5hbWUiOiJhZG1pbiIsImV4cCI6MTc2Njk3MzYxNzg0NywiaWF0IjoxNzY2ODg3MjE3LCJqdGkiOiJmZjBjMjRmOS00Y2I0LTRhMmEtYTYyMi1hZjA5ODM2ZTczZGIiLCJpc3MiOiJodHRwczovL3F1YXJrdXMuaW8vaXNzdWVyIn0.42aetliSDWc866lt9OuVWUG9c2ZoRDM4axqxQ7frWHg"
+    }
+}

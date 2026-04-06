@@ -1,0 +1,9 @@
+{
+    "statuscode":400,
+    "expectedValue":[
+        {
+            "content": "wrong credentials",
+            "severity": "ERROR"
+        }
+    ]
+}

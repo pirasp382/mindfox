@@ -1,0 +1,13 @@
+{
+    "statuscode":400,
+    "expectedValue":[
+        {
+            "content": "Username is null",
+            "severity": "ERROR"
+        },
+        {
+            "content": "Password is null",
+            "severity": "ERROR"
+        }
+    ]
+}
